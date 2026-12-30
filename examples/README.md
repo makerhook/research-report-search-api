@@ -35,4 +35,4 @@ export MAKERHOOK_API_KEY="your-api-key"   # https://makerhook.com/en/account
 | Node.js | [`nodejs/read_section.mjs`](nodejs/read_section.mjs) |
 | Node.js | [`nodejs/read_pages.mjs`](nodejs/read_pages.mjs) |
 
-Questions? Read the [API reference](https://makerhook.com/en/api-mcp/reference).
+Questions? Read the [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api).

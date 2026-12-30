@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://makerhook.com"><img src="images/banner.png" alt="Research Report Search API by Makerhook" width="100%"></a>
+  <a href="https://makerhook.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=research-report-search-api"><img src="images/banner.png" alt="Research Report Search API by Makerhook" width="100%"></a>
 </p>
 
 # Research Report Search API
 
-[![Get API key](https://img.shields.io/badge/Makerhook-Get%20an%20API%20key-111827)](https://makerhook.com/en/account) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://makerhook.com/en/api-mcp/reference) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Get API key](https://img.shields.io/badge/Makerhook-Get%20an%20API%20key-111827)](https://makerhook.com/en/account?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Makerhook Research Report Search API** finds passages, tables and charts in the reports you bought as “PDF + sources”, with the page and section of each, then reads a section or a range of pages within a token budget.
 
@@ -38,9 +38,9 @@ Use it to answer a precise question from your reports, with a citation, in an in
 
 ## How it works
 
-1. **[Create a Makerhook account](https://makerhook.com/en/account)** and copy your API key from [your account](https://makerhook.com/en/account/mcp).
+1. **[Create a Makerhook account](https://makerhook.com/en/account?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api)** and copy your API key from [your account](https://makerhook.com/en/account/mcp?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api).
 2. **Call `https://api.makerhook.com`** with the header `Authorization: Bearer YOUR_API_KEY`.
-3. **Use the result** in your app, or give the same data to your AI assistant with the [MCP server](https://makerhook.com/en/api-mcp).
+3. **Use the result** in your app, or give the same data to your AI assistant with the [MCP server](https://makerhook.com/en/api-mcp?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api).
 
 ```bash
 export MAKERHOOK_API_KEY="your-api-key"
@@ -52,7 +52,7 @@ pip install requests        # Python
 
 Find passages, tables and charts in the reports bought, with the page and section of each. The cheapest way to answer a precise question: only the passages found are returned.
 
-`GET https://api.makerhook.com/v1/account/search` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/account/search` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api)
 
 ### Request parameters
 
@@ -180,7 +180,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 Table of contents of one report bought, with the pages and the estimated tokens of each section. Read it first, then only the sections that answer the question.
 
-`GET https://api.makerhook.com/v1/account/reports/{report}/outline` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/account/reports/{report}/outline` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api)
 
 ### Request parameters
 
@@ -346,7 +346,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 Text of one section of a report bought, within a token budget. Follow next_cursor to read the rest.
 
-`GET https://api.makerhook.com/v1/account/reports/{report}/sections/{section}` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/account/reports/{report}/sections/{section}` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api)
 
 ### Request parameters
 
@@ -489,7 +489,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 Text of a range of PDF pages of a report bought, within a token budget. Follow next_cursor to read the rest.
 
-`GET https://api.makerhook.com/v1/account/reports/{report}/pages` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/account/reports/{report}/pages` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api)
 
 ### Request parameters
 
@@ -667,11 +667,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-[Create a Makerhook account](https://makerhook.com/en/account), copy your API key from [your account](https://makerhook.com/en/account/mcp) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://api.makerhook.com`.
+[Create a Makerhook account](https://makerhook.com/en/account?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api), copy your API key from [your account](https://makerhook.com/en/account/mcp?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://api.makerhook.com`.
 
 ### How much does it cost?
 
-Nothing on top of the reports you bought. The API doesn't use credits. Reports are bought on the site, at the price shown on each report page, excluding VAT. See [Makerhook pricing](https://makerhook.com/en/offers).
+Nothing on top of the reports you bought. The API doesn't use credits. Reports are bought on the site, at the price shown on each report page, excluding VAT. See [Makerhook pricing](https://makerhook.com/en/offers?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api).
 
 ### Which reports can be read?
 
@@ -708,19 +708,19 @@ Any language that can make an HTTP request. This README shows Python and TypeScr
 
 ## Support
 
-- 📚 Read the [API reference](https://makerhook.com/en/api-mcp/reference).
+- 📚 Read the [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api).
 - ✉️ Write to [contact@makerhook.com](mailto:contact@makerhook.com).
-- 🔑 [Get your API key](https://makerhook.com/en/account).
+- 🔑 [Get your API key](https://makerhook.com/en/account?utm_source=github&utm_medium=referral&utm_campaign=research-report-search-api).
 
 ---
 
 <p align="center">
-  <a href="https://makerhook.com">
+  <a href="https://makerhook.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=research-report-search-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Makerhook" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://makerhook.com">Makerhook</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://makerhook.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=research-report-search-api">Makerhook</a>. Examples are released under the MIT license.</sub>
 </p>
